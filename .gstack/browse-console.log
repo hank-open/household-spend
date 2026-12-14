@@ -1,0 +1,24 @@
+[2026-12-14T09:22:46.716Z] [error] The Content Security Policy directive 'upgrade-insecure-requests' is ignored when delivered in a report-only policy.
+[2026-12-14T09:22:50.191Z] [info] Loading the script 'https://static.cloudflareinsights.com/beacon.min.js' violates the following Content Security Policy directive: "script-src-elem https://*.googletagmanager.com https://*.google-analytics.com *.hotjar.com *.hotjar.io 'self' 'unsafe-inline' 'unsafe-eval' *.livechatinc.com staticcdn.co.nz helpline.homecaremedical.co.nz use.typekit.net cdnjs.cloudflare.com". The policy is report-only, so the violation has been logged but no further action has been taken.
+[2026-12-14T09:22:50.199Z] [info] Loading the script 'https://analytics.ahrefs.com/analytics.js' violates the following Content Security Policy directive: "script-src-elem https://*.googletagmanager.com https://*.google-analytics.com *.hotjar.com *.hotjar.io 'self' 'unsafe-inline' 'unsafe-eval' *.livechatinc.com staticcdn.co.nz helpline.homecaremedical.co.nz use.typekit.net cdnjs.cloudflare.com". The policy is report-only, so the violation has been logged but no further action has been taken.
+[2026-12-14T09:22:50.955Z] [info] Connecting to 'https://analytics.ahrefs.com/api/event' violates the following Content Security Policy directive: "connect-src 'self' https://adservice.google.com https://www.google.com https://*.doubleclick.net https://www.google-analytics.com https://*.appcues.com https://*.appcues.net wss://*.appcues.net wss://*.appcues.com https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://analytics.google.com https://www.google.co.nz https://www.google.com.au https://www.google.com.vn https://export.highcharts.com *.hotjar.com *.hotjar.io wss://*.hotjar.com *.livechatinc.com https://app.optimalworkshop.com performance.typekit.net". The policy is report-only, so the violation has been logged but no further action has been taken.
+[2026-12-14T09:22:51.682Z] [warning] Highcharts warning: Consider including the "accessibility.js" module to make your chart more usable for people with disabilities. Set the "accessibility.enabled" option to false to remove this warning. See https://www.highcharts.com/docs/accessibility/accessibility-module.
+[2026-12-14T09:22:55.704Z] [error] The Content Security Policy directive 'upgrade-insecure-requests' is ignored when delivered in a report-only policy.
+[2026-12-14T09:22:55.704Z] [error] The Content Security Policy directive 'upgrade-insecure-requests' is ignored when delivered in a report-only policy.
+[2026-12-14T09:22:56.432Z] [info] Loading the image 'about:blank' violates the following Content Security Policy directive: "img-src 'self' https: https://www.googletagmanager.com https://ssl.gstatic.com https://www.gstatic.com https://www.google-analytics.com https://googleads.g.doubleclick.net https://www.google.com *.ytimg.com https://*.appcues.com https://*.appcues.net res.cloudinary.com cdn.jsdelivr.net https://*.googletagmanager.com https://*.google-analytics.com *.hotjar.com *.hotjar.io *.livechatinc.com shielded.co.nz staticcdn.co.nz p.typekit.net". The policy is report-only, so the violation has been logged but no further action has been taken.
+[2026-12-14T09:22:56.433Z] [error] Failed to load resource: net::ERR_UNKNOWN_URL_SCHEME
+[2026-12-14T09:23:00.338Z] [error] The Content Security Policy directive 'upgrade-insecure-requests' is ignored when delivered in a report-only policy.
+[2026-12-14T09:23:00.338Z] [error] The Content Security Policy directive 'upgrade-insecure-requests' is ignored when delivered in a report-only policy.
+[2026-12-14T09:23:00.371Z] [warning] Hotjar not launching due to suspicious userAgent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.7632.6 Safari/537.36
+[2026-12-14T09:29:44.876Z] [error] Failed to load resource: the server responded with a status of 500 ()
+[2026-12-14T09:29:49.825Z] [error] Breadcrumb element not found.
+[2026-12-14T09:29:49.825Z] [error] Search field not found
+[2026-12-14T09:29:49.826Z] [warning] An error occurred: TypeError: Cannot read properties of null (reading 'innerText')
+    at HTMLDocument.<anonymous> (https://pxweb.stat.si/SiStatData/Resources/Scripts/pxii.js:3215:4)
+[2026-12-14T09:29:49.826Z] [warning] CommandBarShortCuts element not found
+[2026-12-14T09:29:52.229Z] [warning] Form with id 'aspnetForm' not found.
+[2026-12-14T09:29:52.731Z] [warning] Metadata initialization failed: TypeError: Failed to fetch
+[2026-12-14T09:29:52.731Z] [error] Unable to load metadata: TypeError: Failed to fetch
+[2026-12-14T09:29:52.731Z] [error] Unable to process matrix links: TypeError: Failed to fetch
+[2026-12-14T09:29:52.731Z] [error] Failed to retrieve combined data.
+[2026-12-14T09:29:55.569Z] [error] Failed to load resource: net::ERR_CONNECTION_CLOSED
